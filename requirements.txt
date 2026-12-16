@@ -1,0 +1,6 @@
+torch
+transformers==4.46.3
+tokenizers==0.20.3
+huggingface-hub==0.36.2
+sentencepiece
+gradio==5.49.1
